@@ -1,7 +1,7 @@
 [project]
 name = "tracker-lab"
 version = "0.1.0"
-description = "Add your description here"
+description = "a flying object detection simulation"
 readme = "README.md"
 authors = [
     { name = "LaRux", email = "lheureuxc@gmail.com" }
