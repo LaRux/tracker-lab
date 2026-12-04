@@ -1,5 +1,5 @@
 #virtual env
-.venv/ 
+.venv/
 
 #bytecode caches
 __pycache__/
@@ -14,4 +14,4 @@ __pycache__/
 /mlruns/
 
 #secrets
-.env 
+.env
